@@ -1,0 +1,1 @@
+export default function App(){return <h1>Sports Analyzer AI</h1>}
